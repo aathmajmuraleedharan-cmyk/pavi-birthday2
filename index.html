@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<meta name="description" content="A birthday story written for Pavi — the masterpiece.">
+<title>PAVI — The Masterpiece</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#090909;--gold:#c9a96e;--gold2:#f0d8a5;--muted:#a49b8c;--white:#f4f0e8;--line:rgba(201,169,110,.24)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:"DM Sans",sans-serif;font-weight:300;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 50% 15%,rgba(128,94,45,.13),transparent 45%),radial-gradient(ellipse at 85% 80%,rgba(128,94,45,.07),transparent 40%)}
+#stars{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.6}
+button{font:inherit}.topline{position:fixed;top:0;left:0;right:0;height:2px;background:rgba(201,169,110,.12);z-index:20}.progress{height:100%;width:0;background:var(--gold);transition:width .3s}
+.nav{position:fixed;top:0;left:0;right:0;padding:20px 6vw;display:flex;justify-content:space-between;align-items:center;z-index:10;background:linear-gradient(#090909dd,transparent)}
+.brand{font-size:11px;letter-spacing:.34em;color:var(--gold);text-transform:uppercase}.sound{border:1px solid var(--line);background:#111a;color:var(--gold2);padding:9px 13px;border-radius:30px;font-size:10px;letter-spacing:.13em;text-transform:uppercase;cursor:pointer}
+main{width:min(850px,88vw);margin:auto}.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:110px 0 70px;position:relative}
+.eyebrow{color:var(--gold);font-size:10px;letter-spacing:.38em;text-transform:uppercase;margin-bottom:26px}
+h1,h2,.serif{font-family:"Cormorant Garamond",serif;font-weight:400}
+h1{font-size:clamp(70px,17vw,150px);line-height:.8;letter-spacing:.02em;margin:0;color:var(--gold2);text-shadow:0 0 50px #c9a96e22}
+.hero-sub{font-family:"Cormorant Garamond",serif;font-size:clamp(19px,3vw,27px);font-style:italic;color:#c6bba8;margin:27px 0 42px}
+.goldline{width:60px;height:1px;background:var(--gold);margin:0 auto 28px}
+.btn{border:1px solid var(--gold);background:transparent;color:var(--gold2);padding:15px 25px;letter-spacing:.19em;text-transform:uppercase;font-size:10px;cursor:pointer;transition:.25s}
+.btn:hover{background:var(--gold);color:#090909;box-shadow:0 0 30px #c9a96e30}
+.scrollhint{position:absolute;bottom:30px;color:#82796c;font-size:9px;letter-spacing:.25em;text-transform:uppercase}
+section.chapter{padding:105px 0;border-top:1px solid var(--line);text-align:center;display:none;opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s}
+section.chapter.visible{display:block}section.chapter.show{opacity:1;transform:none}
+.number{font-size:10px;color:var(--gold);letter-spacing:.3em;margin-bottom:18px}
+h2{font-size:clamp(38px,8vw,66px);line-height:1.02;color:var(--gold2);margin:0 0 28px}
+.copy{max-width:650px;margin:auto;color:#d0c8bb;font-size:clamp(15px,2.2vw,17px);line-height:2}
+.copy p{margin:0 0 19px}.em{font-family:"Cormorant Garamond",serif;font-size:1.35em;font-style:italic;color:var(--gold2)}
+.date{font-family:"Cormorant Garamond",serif;font-size:clamp(42px,10vw,76px);letter-spacing:.12em;color:var(--gold2);margin:20px 0 28px}
+.quote{border-left:1px solid var(--gold);padding:8px 0 8px 22px;text-align:left;max-width:560px;margin:32px auto;color:#d9cdb9;font-family:"Cormorant Garamond",serif;font-size:clamp(21px,4vw,30px);font-style:italic;line-height:1.5}
+.revealbox{margin:34px auto 0;max-width:580px;border:1px solid var(--line);padding:30px 24px;background:linear-gradient(145deg,#17140f88,#0b0b0b88)}
+.hidden-message{display:none;margin-top:22px;color:#d8cdbb;line-height:1.9}.hidden-message.open{display:block;animation:fade .8s both}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.cameo{font-family:"Cormorant Garamond",serif;font-size:clamp(40px,9vw,76px);color:var(--gold2);margin:15px 0}
+.final{padding-bottom:120px!important}.birthday{font-size:clamp(42px,10vw,82px);line-height:1;color:var(--gold2);margin:20px 0}
+.signature{color:var(--gold);font-family:"Cormorant Garamond",serif;font-style:italic;font-size:22px;margin-top:36px}
+footer{text-align:center;padding:25px;color:#655e53;font-size:9px;letter-spacing:.2em;text-transform:uppercase;border-top:1px solid var(--line)}
+@media(max-width:600px){.nav{padding:17px 6vw}.hero{min-height:92svh}.chapter{padding:80px 0!important}.copy{line-height:1.85}.sound{font-size:9px;padding:8px 10px}}
+</style>
+</head>
+<body>
+<canvas id="stars"></canvas><div class="topline"><div class="progress" id="progress"></div></div>
+<header class="nav"><div class="brand">A story for Pavi</div><button class="sound" id="soundBtn" aria-label="Turn background music on">♪ Music: off</button></header>
+<main>
+<section class="hero">
+  <div class="eyebrow">A little universe of her own</div>
+  <h1>PAVI</h1>
+  <div class="goldline"></div>
+  <div class="hero-sub">The masterpiece. The story. The plot twist.</div>
+  <button class="btn" id="begin">Enter the universe</button>
+  <div class="scrollhint">A story written in the stars · scroll to explore</div>
+</section>
+
+<section class="chapter" id="c1">
+  <div class="number">CHAPTER I · THE BEGINNING</div><h2>When a century<br>made way for a story.</h2>
+  <div class="copy">
+    <p>The twentieth century wrapped up its surreal episodes, paving the way for a new futuristic journey filled with unpredictable storylines and the most absurd happenings.</p>
+    <p>And here, my dear sister, as part of a strategic master plan orchestrated by the Gods and my parents, was born an extraordinary creation — much like an artist illustrating their most mysterious yet meaningful masterpiece on the canvas of the universe, ensuring that not a single soul would miss this so-called <span class="em">“MASTERPIECE.”</span></p>
+  </div>
+</section>
+
+<section class="chapter" id="c2">
+  <div class="number">CHAPTER II · THE ARRIVAL</div><h2>According to the legends…</h2>
+  <div class="copy"><p>As far as I remember, I have absolutely no idea whether it was day or night, simply because I wasn't a witness to the event. I was still a fictional character, waiting for my own space in this grand storyline.</p><p>However, according to the legends passed down to me, on the 22nd of December, 1999, in a small town in India, a baby girl was born with a blessed soul and a greater purpose assigned to her.</p></div>
+  <div class="date">22 · 12 · 1999</div>
+  <div class="goldline"></div>
+  <div class="copy"><p>Now, let me tell you a joke, one that I genuinely believe deserves a place in the history books.</p><p>That Christmas, even Santa decided not to show up for his annual gift distribution. Guess why?</p></div>
+  <div class="quote">Because the entire human race had already received its most priceless gift on the Christmas Eve of 1999!</div>
+  <div class="copy"><p>That priceless gift continued to grow, and eventually, Santa decided to take retirement after distributing what could arguably be called the gift of the century. He has since shifted his attention towards his own old-age goals.</p><p>Her story continued to unfold. Even the tides were left astonished by the events of her life, while the mountain ranges apparently joined her ever-growing fan club.</p></div>
+</section>
+
+<section class="chapter" id="c3">
+  <div class="number">CHAPTER III · THE DIRECTOR’S CUT</div><h2>But the story<br>doesn't end here.</h2>
+  <div class="copy"><p>And if you're wondering why I'm describing her with such extraordinary references, let me clarify that this is not merely an ordinary birthday narration. Every masterpiece deserves a proper introduction, and this one certainly deserves its own director's cut!</p></div>
+</section>
+
+<section class="chapter" id="c4">
+  <div class="number">CHAPTER IV · BEYOND THE FRAME</div><h2>Your story is bigger<br>than the world can see.</h2>
+  <div class="copy">
+    <p>The contents of this story go far beyond what meets the eye.</p>
+    <p>Your life, in many ways, has never been entirely your own. It has also been a physical, emotional and intellectual space for the entire social ecosystem that has existed around you, right from the very beginning. Some have respected and valued that space, while others have chosen to exploit it.</p>
+    <p class="em">After all, every story has its own villain, sister!</p>
+    <p>But remember, your greatest strength lies in what you carry within yourself. Never underestimate the person you are, never lose sight of your own worth, and always remain open to new experiences, perspectives and possibilities.</p>
+    <p>The world has plenty of characters to introduce into your storyline, but never let anyone else take control of your narrative.</p>
+  </div>
+</section>
+
+<section class="chapter" id="c5">
+  <div class="number">CHAPTER V · THE CAMEO</div><h2>Every great show<br>needs one.</h2>
+  <div class="copy"><p>And now, coming to the most interesting part!</p><p>As per the latest Gen-Z trends, every great show needs a cameo star. And honestly, I don't think I need to explain who that particular character is to you.</p></div>
+  <div class="revealbox">
+    <div class="eyebrow">A special appearance</div>
+    <button class="btn" id="reveal">Reveal the cameo star</button>
+    <div class="hidden-message" id="cameoMessage">
+      <div class="cameo">Yours truly.</div>
+      <p>He might not be the greatest being to have ever existed, nor does he necessarily qualify as a <span class="em">“MASTERPIECE.”</span> But one thing is certain: when the moment is right, he knows exactly how to steal the show!</p>
+      <p>For all time, anywhere and everywhere, this particular cameo star is always ready to be at your service, sister…</p>
+      <p class="em">Unless, of course, he's sleeping.</p>
+      <p>No worries! Just wake him up, and together, let's rock the storyline!</p>
+    </div>
+  </div>
+</section>
+
+<section class="chapter final" id="c6">
+  <div class="number">THE GRAND FINALE · 22 DECEMBER</div><h2>To the masterpiece herself…</h2>
+  <div class="copy"><p>May this new chapter of your life bring you endless happiness, beautiful adventures, remarkable achievements and countless reasons to smile. May you continue to surprise the universe with your extraordinary existence and keep creating stories worth telling.</p><p>Stay the wonderful person you are, keep shining in your own unique way, and never let the universe run out of reasons to celebrate you.</p><p>No matter how unpredictable the storyline gets, remember that you have a cameo star who will always be there to make things a little more interesting, a little more chaotic and definitely a lot more fun!</p></div>
+  <div class="birthday">HAPPY<br>BIRTHDAY, PAVI!</div>
+  <div class="goldline"></div>
+  <div class="copy"><p>May your journey ahead be as extraordinary as the story that brought you into this universe. Here's to another year of adventures, unexpected plot twists, legendary moments and a lifetime of beautiful memories!</p></div>
+  <div class="signature">With love,<br>Your favourite cameo star<br><small>(who occasionally needs to be woken up)</small></div>
+</section>
+</main>
+<footer>End of chapter? Never. · Made for Pavi, with love.</footer>
+<script>
+const chapters=[...document.querySelectorAll('.chapter')];
+const progress=document.getElementById('progress');
+function showNext(){const next=chapters.find(x=>!x.classList.contains('visible'));if(next){next.classList.add('visible');requestAnimationFrame(()=>next.classList.add('show'));setTimeout(()=>next.scrollIntoView({behavior:'smooth',block:'start'}),80)}}
+document.getElementById('begin').addEventListener('click',()=>{showNext()});
+chapters.forEach((ch,i)=>{if(i<chapters.length-1){const b=document.createElement('button');b.className='btn';b.textContent='Continue the story';b.style.marginTop='35px';b.addEventListener('click',showNext);ch.appendChild(b)}});
+document.getElementById('reveal').addEventListener('click',e=>{document.getElementById('cameoMessage').classList.add('open');e.currentTarget.textContent='Cameo successfully revealed';e.currentTarget.disabled=true;e.currentTarget.style.opacity='.55'});
+window.addEventListener('scroll',()=>{const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+'%'});
+
+// Original soft ambient music. Audio starts only after the visitor taps the music button.
+let audioCtx = null, master = null, musicOn = false, timers = [];
+
+async function startMusic() {
+  const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+  if (!AudioContextClass) {
+    alert("This browser does not support the background music. Please try Chrome or Safari.");
+    musicOn = false;
+    return;
+  }
+  try {
+    if (!audioCtx) audioCtx = new AudioContextClass();
+    if (audioCtx.state === "suspended") await audioCtx.resume();
+    if (master) { try { master.disconnect(); } catch (_) {} }
+    master = audioCtx.createGain();
+    master.gain.setValueAtTime(0.0001, audioCtx.currentTime);
+    master.connect(audioCtx.destination);
+    const chords = [[261.63,329.63,392],[220,261.63,329.63],[174.61,220,261.63],[196,246.94,293.66]];
+    let index = 0;
+    function playChord() {
+      if (!musicOn || !audioCtx || audioCtx.state !== "running") return;
+      const now = audioCtx.currentTime;
+      const chord = chords[index++ % chords.length];
+      chord.forEach((freq,j) => {
+        const osc = audioCtx.createOscillator(), voiceGain = audioCtx.createGain();
+        osc.type = "sine"; osc.frequency.setValueAtTime(freq, now);
+        voiceGain.gain.setValueAtTime(0.0001, now);
+        voiceGain.gain.exponentialRampToValueAtTime(0.075/(j+1), now+1.8);
+        voiceGain.gain.exponentialRampToValueAtTime(0.0001, now+6.5);
+        osc.connect(voiceGain); voiceGain.connect(master);
+        osc.start(now); osc.stop(now+6.7);
+      });
+      master.gain.setTargetAtTime(0.8, now, 0.8);
+      timers.push(setTimeout(playChord, 5200));
+    }
+    playChord();
+  } catch (error) {
+    console.error("Background music could not start:", error);
+    musicOn = false;
+    const button = document.getElementById("soundBtn");
+    button.textContent = "♪ Music: off";
+    button.setAttribute("aria-label", "Turn background music on");
+  }
+}
+function stopMusic() {
+  musicOn = false; timers.forEach(clearTimeout); timers = [];
+  if (master && audioCtx) master.gain.setTargetAtTime(0.0001, audioCtx.currentTime, 0.25);
+}
+document.getElementById("soundBtn").addEventListener("click", async () => {
+  const button = document.getElementById("soundBtn");
+  if (!musicOn) {
+    musicOn = true; button.textContent = "♪ Music: starting…";
+    await startMusic();
+    if (musicOn) { button.textContent = "♪ Music: on"; button.setAttribute("aria-label", "Turn background music off"); }
+  } else {
+    stopMusic(); button.textContent = "♪ Music: off"; button.setAttribute("aria-label", "Turn background music on");
+  }
+});
+const canvas=document.getElementById('stars'),ctx=canvas.getContext('2d');let dots=[];
+function resize(){canvas.width=innerWidth*devicePixelRatio;canvas.height=innerHeight*devicePixelRatio;ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);dots=Array.from({length:Math.min(110,Math.floor(innerWidth/5))},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*1.2+.2,a:Math.random()*.5+.15,s:Math.random()*.004+.001}))}
+function draw(){ctx.clearRect(0,0,innerWidth,innerHeight);dots.forEach(d=>{d.a+=d.s;if(d.a>.7||d.a<.12)d.s*=-1;ctx.fillStyle=`rgba(218,190,137,${d.a})`;ctx.beginPath();ctx.arc(d.x,d.y,d.r,0,Math.PI*2);ctx.fill()});requestAnimationFrame(draw)}
+addEventListener('resize',resize);resize();draw();
+</script>
+</body></html>
